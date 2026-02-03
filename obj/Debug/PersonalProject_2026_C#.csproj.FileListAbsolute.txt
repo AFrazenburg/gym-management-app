@@ -1,0 +1,14 @@
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C#.csproj.AssemblyReference.cache
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C#.csproj.CoreCompileInputs.cache
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\bin\Debug\PersonalProject_2026_C#.exe.config
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\bin\Debug\PersonalProject_2026_C#.exe
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\bin\Debug\PersonalProject_2026_C#.pdb
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C#.exe
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C#.pdb
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C#.exe.config
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C_.Login.resources
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C#.csproj.GenerateResource.cache
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C_.Dashboard.resources
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C_.Delete.resources
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C_.Register.resources
+C:\Users\aaliy\source\repos\PersonalProject_2026_C#\obj\Debug\PersonalProject_2026_C_.Update.resources

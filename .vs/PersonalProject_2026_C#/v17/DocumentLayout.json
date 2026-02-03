@@ -1,0 +1,268 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\datahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:datahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:update.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\filehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:filehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\properties\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:properties\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|c:\\users\\aaliy\\source\\repos\\personalproject_2026_c#\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{271B0C60-F20B-48DB-87B0-8F0202D42A11}|PersonalProject_2026_C#.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T09:20:55.408Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Register.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Register.cs",
+              "RelativeDocumentMoniker": "Register.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Register.cs [Design]",
+              "RelativeToolTip": "Register.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T16:57:43.596Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Register.cs",
+              "RelativeDocumentMoniker": "Register.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Register.cs",
+              "RelativeToolTip": "Register.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T22:35:04.61Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Update.cs",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Update.cs",
+              "RelativeDocumentMoniker": "Update.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Update.cs",
+              "RelativeToolTip": "Update.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T23:24:22.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataHandler.cs",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\DataHandler.cs",
+              "RelativeDocumentMoniker": "DataHandler.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\DataHandler.cs",
+              "RelativeToolTip": "DataHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T17:26:39.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cs",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Delete.cs",
+              "RelativeDocumentMoniker": "Delete.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Delete.cs",
+              "RelativeToolTip": "Delete.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T23:07:24.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Login.cs [Design]",
+              "RelativeToolTip": "Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:27:41.766Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Dashboard.cs",
+              "RelativeToolTip": "Dashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T21:52:21.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Delete.cs",
+              "RelativeDocumentMoniker": "Delete.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Delete.cs [Design]",
+              "RelativeToolTip": "Delete.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T16:59:10.586Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FileHandler.cs",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\FileHandler.cs",
+              "RelativeDocumentMoniker": "FileHandler.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\FileHandler.cs",
+              "RelativeToolTip": "FileHandler.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T04:37:35.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Update.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Update.cs",
+              "RelativeDocumentMoniker": "Update.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Update.cs [Design]",
+              "RelativeToolTip": "Update.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T16:58:18.348Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Login.cs",
+              "RelativeToolTip": "Login.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAmwD4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T05:35:23.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Properties\\Employee.cs",
+              "RelativeDocumentMoniker": "Properties\\Employee.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Properties\\Employee.cs",
+              "RelativeToolTip": "Properties\\Employee.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T04:14:05.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\aaliy\\source\\repos\\PersonalProject_2026_C#\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAkwC8AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T02:57:43.639Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
